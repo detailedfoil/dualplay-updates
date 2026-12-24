@@ -1,0 +1,3 @@
+version=0.3.4.0
+file=DualPlay-0.3.4.zip
+sha256=4d3d29c0b81bb9e09fdff97dd5444877fc5b2e44f98573ee40e2b2648eec57b0
