@@ -1,3 +1,3 @@
-version=0.3.11.0
-file=DualPlay-0.3.11.zip
-sha256=903a10cad7fe604a77eabc684381c86eff4467b2a0d1a95db66069b4ae27e391
+version=0.3.12.0
+file=DualPlay-0.3.12.zip
+sha256=c12fe9873ee96527f48791f267f1413280f15f2f208f2e7af731dfbe2a3a3915
